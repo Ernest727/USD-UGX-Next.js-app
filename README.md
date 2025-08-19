@@ -1,0 +1,1 @@
+USD/UGX Live Rate (Next.js) — uses exchangerate.host via /api/rate.
